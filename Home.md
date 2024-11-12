@@ -6,7 +6,7 @@ Este proyecto esta elaborado para recopilar diferentes recursos gratuitos útile
 
 ## Contenidos
 - Recursos
-  - [Recursos Web](Recursos Web)
+  - [Recursos Web](Recursos-Web)
   - [Herramientas para desarrolladores](#herramientas-para-desarrolladores)
   - [Clientes gráficos](#clientes-gráficos)
   - [Videos](#videos)
