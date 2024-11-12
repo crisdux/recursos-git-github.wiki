@@ -1,0 +1,13 @@
+#### Recursos web 🖥️
+- [Git Cheat Sheet - NDP Software](https://ndpsoftware.com/git-cheatsheet.html#loc=workspace): Un recurso visual interactivo que explica los diferentes comandos de Git y cómo se relacionan entre sí en el flujo de trabajo de Git.
+- [Git by Example - Anton Z](https://antonz.org/git-by-example/): Un recurso basado en ejemplos prácticos que detalla el uso de Git paso a paso y ofrece referencias rápidas a comandos y prácticas comunes.
+- [Git Immersion](https://gitimmersion.com/lab_04.html): Un resumen práctico con casos de uso concretos de cómo y cuándo aplicar ciertos comandos de Git.
+- [Git lista de comandos más usados](https://dev.to/duxtech/git-cheat-sheet-4le1): cheetsheet propio elevorado en un post de devto.
+- [Entendiendo git rebase](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase): guía practica y terorica para entender los fundamentos de git rebase, tipos de rebase, cuando usarlo, etc. 
+- [merge vs rebase](https://www.atlassian.com/git/tutorials/merging-vs-rebasing): comprende los conceptos de rebase y merge, cuando usar uno u el otro, etc.
+- [Visualizing Git](https://git-school.github.io/visualizing-git/#free): herramienta que tranforma los comandos git que hagas en grafos interactivos para comprender a profundidad y graficamente el uso de git y github. 
+- [¿Qué es un contro de versiones y como funciona?](https://www.freecodecamp.org/espanol/news/git-vs-github-what-is-version-control-and-how-does-it-work/): blog en español de freecodecamp donde te enseña las bases teoricas de los que es un sistema de control distrubuido y como funciona en la practica
+- [git stash](https://www.atlassian.com/git/tutorials/saving-changes/git-stash): que es, paa que sirve y cuando usar el stach de git para poner en pausa nuestro trabajo y continuarlo mas tarde. 
+- [git reflog](https://www.atlassian.com/git/tutorials/rewriting-history/git-reflog): aprende este poderoso comnado de git para recuperar commits que creias perdidos, no olvides que git guarda todo. 
+- [10 comandos git que deberias saber](https://www.freecodecamp.org/espanol/news/10-comandos-de-git-que-todo-desarrollador-deberia-saber/): resumen de los 10 comandos mas importantes que debes dominar en git
+- [7 comandos git que no conocias](https://www.freecodecamp.org/espanol/news/git-commandos-podrias-no-conocer/): resumen de 7 comandos git que necesitas saber 
