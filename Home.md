@@ -7,10 +7,9 @@ Este proyecto esta elaborado para recopilar diferentes recursos gratuitos útile
 ## Contenidos
 - Recursos
   - [Recursos Web](Recursos-Web)
-  - [Herramientas para desarrolladores](#herramientas-para-desarrolladores)
-  - [Clientes gráficos](#clientes-gráficos)
-  - [Videos](#videos)
-  - [Markdown](#markdown)
-  - [Pull Request](#pull-request)
-- [Contribuir](#contribuir)
-- [Licencia](#licencia)
+  - [Herramientas para desarrolladores ](Herramientas-para-desarrolladores)
+  - [Clientes graficos](Clientes-graficos) 
+  - [Videos](Videos)
+  - [Markdown](Markdown)
+  - [Pull Request](Pull-Resquest)
+
