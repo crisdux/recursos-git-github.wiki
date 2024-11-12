@@ -1,0 +1,2 @@
+#### Pull Request 😎
+- [¿Como hacer un pull request?](https://dev.to/duxtech/como-hacer-un-pull-request-a-github-4c9l): blog escrito por mi mismo enumenrando los pasos básicos para poder hacer un pull resquest de manera simple
