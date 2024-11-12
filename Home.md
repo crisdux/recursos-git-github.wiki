@@ -5,8 +5,8 @@ Este proyecto esta elaborado para recopilar diferentes recursos gratuitos útile
 ![imagen](https://github.com/user-attachments/assets/749f4afa-ff49-4184-9d71-328a079b2d03)
 
 ## Contenidos
-- [Recursos](#recursos)
-  - [Recursos Web](#recursos-web)
+- Recursos
+  - [Recursos Web](Recursos Web)
   - [Herramientas para desarrolladores](#herramientas-para-desarrolladores)
   - [Clientes gráficos](#clientes-gráficos)
   - [Videos](#videos)
